@@ -1,0 +1,13 @@
+{
+  "name": "ai-support-system",
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "bun --cwd server dev",
+    "dev:client": "bun --cwd client dev",
+    "dev": "bun --cwd server dev & bun --cwd client dev"
+  }
+}
